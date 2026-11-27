@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Nana Bene I Foundation emblem">
+  <rect width="200" height="200" rx="24" fill="#ffffff"/>
+  <circle cx="100" cy="100" r="70" fill="#6c3477"/>
+  <circle cx="100" cy="100" r="48" fill="#f2b42b"/>
+  <text x="100" y="108" text-anchor="middle" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="#6c3477">NBI</text>
+</svg>

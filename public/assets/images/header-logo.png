@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" role="img" aria-label="Nana Bene I Foundation">
+  <rect width="240" height="64" rx="8" fill="#6c3477"/>
+  <circle cx="32" cy="32" r="18" fill="#f2b42b"/>
+  <text x="56" y="28" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#ffffff">NANA BENE I</text>
+  <text x="56" y="46" font-family="system-ui,sans-serif" font-size="11" fill="#f8f7f5">FOUNDATION</text>
+</svg>

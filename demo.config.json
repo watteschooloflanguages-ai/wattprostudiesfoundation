@@ -1,0 +1,6 @@
+{
+  "_readme": "Demo mode is OFF. Changing \"enabled\" to true switches on sample accounts whose password is shown on the login page: for demonstrations only, never on a public site. While it is off, the sample accounts and their records are removed when the app starts. Even when enabled it is ignored if APP_URL is set or a live Paystack key is configured, and SEED_DEMO=false always switches it off.",
+  "enabled": false,
+  "password": "Learning-Demo-2026",
+  "embeddedPreview": true
+}

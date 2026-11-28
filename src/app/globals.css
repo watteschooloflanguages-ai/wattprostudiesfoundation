@@ -1,0 +1,212 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coral: #e23b33;
+  --color-coral-dark: #b92b28;
+  --color-gold: #f2b42b;
+  --color-plum: #6c3477;
+  --color-charcoal: #212226;
+  --color-sand: #faf6f0;
+  --color-blush: #fdeeec;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-quicksand), ui-sans-serif, system-ui, sans-serif;
+  --font-accent: var(--font-caveat), cursive;
+}
+
+@layer base {
+  /*
+   * The header stays fixed at the top, so anything the browser scrolls to (a "#section" link, or the
+   * next field when moving with the Tab key) must stop below it rather than underneath it.
+   * No smooth scrolling: it animated every page change and broke the Back button's scroll position.
+   */
+  html {
+    scroll-padding-top: 6.5rem;
+  }
+  @media (min-width: 80rem) {
+    html {
+      scroll-padding-top: 9.5rem;
+    }
+  }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-charcoal);
+    background: #ffffff;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-plum);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-gold);
+  }
+  summary {
+    cursor: pointer;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .section {
+    @apply py-16 sm:py-20;
+  }
+  .kicker {
+    @apply text-sm font-bold uppercase tracking-[0.14em] text-coral-dark;
+  }
+  .on-dark .kicker {
+    @apply text-gold;
+  }
+  .h-section {
+    @apply mt-3 text-3xl text-charcoal sm:text-4xl;
+  }
+  .copy {
+    @apply max-w-[66ch] text-[1.0625rem] leading-relaxed text-neutral-700;
+  }
+  .card {
+    @apply rounded-3xl bg-white p-6 shadow-sm ring-1 ring-black/10 sm:p-8;
+  }
+  /* Large call-to-action: coral with 19px bold white text (WCAG AA large text). */
+  .btn {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-7 py-3 text-center text-[1.1875rem] font-bold leading-tight transition-colors;
+  }
+  .btn-primary {
+    @apply bg-coral text-white hover:bg-coral-dark;
+  }
+  .btn-gold {
+    @apply bg-gold text-charcoal hover:bg-[#ffc94d];
+  }
+  .btn-outline {
+    @apply border-2 border-charcoal text-charcoal hover:bg-charcoal hover:text-white;
+  }
+  .btn-light {
+    @apply border-2 border-white text-white hover:bg-white hover:text-charcoal;
+  }
+  /* Compact buttons use the darker red so small white text keeps a 6:1 contrast ratio. */
+  .btn-sm {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-coral-dark px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-charcoal;
+  }
+  .btn-sm-outline {
+    @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-full border-2 border-charcoal bg-white px-4 py-2 text-sm font-bold text-charcoal transition-colors hover:bg-charcoal hover:text-white;
+  }
+  .btn[disabled],
+  .btn-sm[disabled],
+  .btn-sm-outline[disabled] {
+    @apply cursor-not-allowed opacity-60;
+  }
+  .label {
+    @apply mb-1.5 block text-[0.95rem] font-semibold text-charcoal;
+  }
+  .input {
+    @apply block w-full rounded-xl border border-neutral-400 bg-white px-4 py-3 text-base text-charcoal placeholder:text-neutral-500;
+  }
+  .input:focus {
+    @apply border-plum;
+  }
+  .input[aria-invalid="true"] {
+    @apply border-2 border-coral-dark;
+  }
+  .hint {
+    @apply mt-1.5 text-sm text-neutral-600;
+  }
+  .field-error {
+    @apply mt-1.5 text-sm font-semibold text-coral-dark;
+  }
+  .link {
+    @apply font-semibold text-coral-dark underline underline-offset-4 hover:text-charcoal;
+  }
+  .on-dark .link {
+    @apply text-gold hover:text-white;
+  }
+  .faq {
+    @apply rounded-2xl bg-white ring-1 ring-black/10;
+  }
+  .faq > summary {
+    @apply flex list-none items-start justify-between gap-4 px-5 py-4 text-left font-heading text-lg font-bold text-charcoal;
+  }
+  .faq > summary::-webkit-details-marker {
+    display: none;
+  }
+  .faq > summary::after {
+    content: "+";
+    @apply grid h-7 w-7 shrink-0 place-items-center rounded-full bg-blush text-xl leading-none text-coral-dark;
+  }
+  .faq[open] > summary::after {
+    content: "–";
+  }
+  .faq > div {
+    @apply px-5 pb-5 leading-relaxed text-neutral-700;
+  }
+
+  /* Tables become stacked cards on small screens; each cell shows its column name. */
+  .rtable {
+    @apply w-full border-collapse text-left text-sm;
+  }
+  .rtable th {
+    @apply border-b-2 border-neutral-200 px-3 py-3 text-xs font-bold uppercase tracking-wide text-neutral-600;
+  }
+  .rtable td {
+    @apply border-b border-neutral-200 px-3 py-3 align-top;
+  }
+  @media (max-width: 767px) {
+    .rtable thead {
+      @apply sr-only;
+    }
+    .rtable tr {
+      @apply mb-4 block rounded-2xl bg-white p-3 ring-1 ring-black/10;
+    }
+    .rtable td {
+      @apply flex justify-between gap-4 border-b border-neutral-100 px-1 py-2 text-right;
+    }
+    .rtable td:last-child {
+      @apply border-b-0;
+    }
+    .rtable td::before {
+      content: attr(data-label);
+      @apply shrink-0 text-left text-xs font-bold uppercase tracking-wide text-neutral-600;
+    }
+    .rtable td.cell-block {
+      @apply block text-left;
+    }
+    .rtable td.cell-block::before {
+      @apply mb-2 block;
+    }
+  }
+}
+
+/* Thin bar across the top while the next page is being fetched (see components/nav-progress.tsx). */
+@keyframes nav-progress-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(400%);
+  }
+}
+@keyframes nav-progress-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

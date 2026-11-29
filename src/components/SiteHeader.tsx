@@ -127,8 +127,8 @@ export function SiteHeader({
             aria-label="Nana Bene I Foundation Home"
           >
             <img
-              src="/assets/images/header-logo.svg"
-              alt="Nana Bene I IT Foundation emblem"
+              src="/assets/images/foundation-logo.png"
+              alt="Nana Bene I Foundation logo"
               className="h-14 w-auto object-contain"
             />
             <div className="hidden sm:block leading-tight">

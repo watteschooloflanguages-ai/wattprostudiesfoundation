@@ -68,15 +68,15 @@ export default function AboutUsPage() {
         subtitle="Opening pathways to digital learning, technology skills, and opportunity for girls, young people, persons with disabilities, and underserved learners in Ghana."
       />
 
-      {/* Purpose Section — Uses supplied about-logo.svg on clean white card */}
+      {/* Foundation logo */}
       <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             <div className="lg:col-span-5">
               <div className="rounded-3xl border border-neutral-200 bg-white p-8 sm:p-10 shadow-sm flex items-center justify-center">
                 <img
-                  src="/assets/images/about-logo.svg"
-                  alt="The Nana Bene I IT Foundation Scholarship Program — Get Trained, Get Certified!"
+                  src="/assets/images/foundation-logo.png"
+                  alt="Nana Bene I Foundation logo"
                   className="w-full max-w-sm h-auto object-contain"
                 />
               </div>

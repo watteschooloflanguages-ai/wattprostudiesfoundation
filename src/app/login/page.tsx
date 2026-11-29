@@ -53,8 +53,8 @@ function LoginFormInner() {
       <div className="rounded-3xl bg-white border border-neutral-200 p-7 sm:p-9 shadow-sm space-y-6">
         <div className="text-center space-y-2">
           <img
-            src="/assets/images/header-logo.svg"
-            alt="Nana Bene I Foundation emblem"
+            src="/assets/images/foundation-logo.png"
+            alt="Nana Bene I Foundation logo"
             className="h-14 w-auto mx-auto object-contain"
           />
           <h1 className="font-heading text-2xl sm:text-3xl font-bold text-charcoal">

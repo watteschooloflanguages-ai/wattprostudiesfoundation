@@ -50,9 +50,8 @@ export function SiteFooter({
               Ghanaian youth, girls and persons with disabilities.
             </p>
             <p className="text-xs leading-relaxed text-neutral-400">
-              Membership, scholarship applications, and learning-platform access are
-              separate processes. Paying for membership or submitting an application does
-              not guarantee a scholarship or training place.
+              Membership, applications, and learning-platform access are separate. Paying
+              for membership or applying does not guarantee a scholarship or training place.
             </p>
           </div>
 

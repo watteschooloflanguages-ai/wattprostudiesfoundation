@@ -51,6 +51,20 @@ const IT_CAREER_TOPICS = [
   "Microsoft Office",
 ];
 
+const TRAINING_PROVIDER_LOGOS = [
+  { src: "/assets/images/partner-aws.png", alt: "AWS" },
+  { src: "/assets/images/partner-cisco.png", alt: "Cisco" },
+  { src: "/assets/images/partner-comptia.png", alt: "CompTIA" },
+  { src: "/assets/images/partner-ec-council.png", alt: "EC-Council" },
+  { src: "/assets/images/partner-isc2.png", alt: "ISC2" },
+  { src: "/assets/images/partner-it-specialist.png", alt: "IT Specialist" },
+  { src: "/assets/images/partner-microsoft.png", alt: "Microsoft" },
+  { src: "/assets/images/partner-pmi.png", alt: "Project Management Institute" },
+  { src: "/assets/images/partner-vmware.png", alt: "VMware" },
+  { src: "/assets/images/partner-psi.png", alt: "Professional Studies Institute" },
+  { src: "/assets/images/partner-pearson.png", alt: "Pearson" },
+] as const;
+
 const CORE_VALUES = [
   {
     title: "Empowerment and inclusion",
@@ -476,6 +490,42 @@ export default async function TrainingPartnerPage() {
                 provider and confirmed independently in your Member-Dashboard.
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Technology & Certification Partners */}
+      <section className="py-14 sm:py-16 bg-white border-b border-neutral-200/80">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-8">
+            <p className="text-xs font-bold uppercase tracking-widest text-coral mb-2">
+              Career-ready learning
+            </p>
+            <h2 className="font-heading text-3xl sm:text-4xl font-bold text-charcoal">
+              Technology pathways and professional certifications
+            </h2>
+            <p className="mt-3 text-sm sm:text-base text-neutral-600 leading-relaxed">
+              Explore learning topics inspired by leading technology providers and
+              certification organisations. Provider names indicate learning areas only
+              and do not imply endorsement or guaranteed certification.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 sm:gap-5">
+            {TRAINING_PROVIDER_LOGOS.map((provider) => (
+              <div
+                key={provider.src}
+                className="min-h-28 sm:min-h-32 rounded-2xl border border-neutral-200 bg-white p-4 flex items-center justify-center shadow-2xs"
+                title={provider.alt}
+              >
+                <img
+                  src={provider.src}
+                  alt={provider.alt}
+                  loading="lazy"
+                  className="max-h-20 max-w-full w-auto object-contain"
+                />
+              </div>
+            ))}
           </div>
         </div>
       </section>

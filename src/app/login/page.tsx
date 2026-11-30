@@ -54,8 +54,8 @@ function LoginFormInner() {
         <div className="text-center space-y-2">
           <img
             src="/assets/images/foundation-logo.png"
-            alt="Nana Bene I Foundation logo"
-            className="h-14 w-auto mx-auto object-contain"
+            alt="Nana Bene I Foundation"
+            className="h-20 w-auto max-w-full mx-auto object-contain"
           />
           <h1 className="font-heading text-2xl sm:text-3xl font-bold text-charcoal">
             Member Login

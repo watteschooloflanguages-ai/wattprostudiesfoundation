@@ -34,23 +34,15 @@ export function SiteFooter({
     <footer className="bg-charcoal text-neutral-200 border-t-4 border-coral">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
-          {/* Foundation branding */}
+          {/* Brand Column */}
           <div className="lg:col-span-4 space-y-4">
             <Link href="/" className="inline-flex items-center gap-3">
               <div className="bg-white rounded-xl p-2 shadow-sm">
                 <img
                   src="/assets/images/foundation-logo.png"
                   alt="Nana Bene I IT Foundation logo"
-                  className="h-12 w-auto object-contain"
+                  className="h-16 w-auto max-w-[260px] object-contain"
                 />
-              </div>
-              <div>
-                <p className="font-heading text-lg font-bold text-white leading-tight">
-                  Nana Bene I Foundation
-                </p>
-                <p className="font-accent text-xl text-gold leading-tight">
-                  Learning today. Building tomorrow.
-                </p>
               </div>
             </Link>
             <p className="text-sm leading-relaxed text-neutral-300">

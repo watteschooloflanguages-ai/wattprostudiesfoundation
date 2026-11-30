@@ -128,17 +128,9 @@ export function SiteHeader({
           >
             <img
               src="/assets/images/foundation-logo.png"
-              alt="Nana Bene I Foundation logo"
-              className="h-14 w-auto object-contain"
+              alt="Nana Bene I IT Foundation"
+              className="h-14 w-auto max-w-[240px] object-contain"
             />
-            <div className="hidden sm:block leading-tight">
-              <span className="block font-heading text-base font-bold text-charcoal group-hover:text-coral transition-colors">
-                Nana Bene I Foundation
-              </span>
-              <span className="block text-xs text-neutral-600">
-                Learning today. Building tomorrow.
-              </span>
-            </div>
           </Link>
 
           {/* Fixed Primary Navigation */}
